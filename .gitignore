@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+database.db
+backups/
+relatorios_baseline/
